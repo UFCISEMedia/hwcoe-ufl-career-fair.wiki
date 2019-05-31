@@ -16,4 +16,4 @@ Once you have added your event information, you can go to any page or post on yo
 
 **NOTE:** Multiple data tags can be used on a page, even one after another.  
 
-[View a demonstration.](https://www.cise.ufl.edu/~alogan/tutorials/EventInfoDemo.mp4){:target="_blank"}
+[View a demonstration.](https://www.cise.ufl.edu/~alogan/tutorials/EventInfoDemo.mp4)
