@@ -5,6 +5,6 @@ This documentation is meant to be a supplement to the [HWCOE Theme Documentation
 * [Implementing the Theme](https://github.com/UFCISEMedia/hwcoe-ufl-career-fair/wiki/Theme-Implementation)
 * [Inputting your career fair information](https://github.com/UFCISEMedia/hwcoe-ufl-career-fair/wiki/Career-Fair-Details) (dates, times, location, etc.)
 * [Adding companies to the homepage](https://github.com/UFCISEMedia/hwcoe-ufl-career-fair/wiki/Display-Companies) (or any page)
-* Optional plugin for student registration
+* [Optional plugin for student registration](https://github.com/UFCISEMedia/hwcoe-ufl-career-fair/wiki/Student-Registration)
 
 ## [Recommended Plugins](https://github.com/UFCISEMedia/hwcoe-ufl-career-fair/wiki/Plugins)
