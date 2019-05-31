@@ -1,0 +1,10 @@
+# HWCOE UFL Career Fair Theme Documentation
+This documentation is meant to be a supplement to the [HWCOE Theme Documentation](https://github.com/hwcoe/hwcoe-ufl/wiki). Directions for site customization can be found at the main Wiki, but items specific to the Career Fair Theme will be found here.
+
+## Getting Started
+* Implementing the theme
+* Inputting your career fair information (dates, times, location, etc.)
+* Adding companies to the homepage (or any page)
+* Optional plugin for student registration
+
+## Recommended Plugins
