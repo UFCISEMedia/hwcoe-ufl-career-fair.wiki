@@ -1,9 +1,6 @@
 # Getting Started
-* Recommended Plugins
-
-# Career Fair Details
-* Adding Career Fair Information
-* Inputting the data throughout your site. 
+* [Recommended Plugins](https://github.com/UFCISEMedia/hwcoe-ufl-career-fair/wiki/Plugins)
+* [Adding career fair information](https://github.com/UFCISEMedia/hwcoe-ufl-career-fair/wiki/Career-Fair-Details)
 
 # Display Companies
 * 
