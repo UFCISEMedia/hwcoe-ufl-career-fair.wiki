@@ -7,4 +7,4 @@ This documentation is meant to be a supplement to the [HWCOE Theme Documentation
 * Adding companies to the homepage (or any page)
 * Optional plugin for student registration
 
-## Recommended Plugins
+## [Recommended Plugins](https://github.com/UFCISEMedia/hwcoe-ufl-career-fair/wiki/Plugins)
