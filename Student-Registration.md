@@ -7,4 +7,6 @@ The [Participants Registered](https://github.com/UFCISEMedia/cise-cf-participant
 3. Go to Forms > Student Registration > Edit. Click on Post Title. The default post status is draft, meaning you will need to approve each post before they are published live. This can be changed to another status if you wish. 
 4. Go to the Student Registration Form Settings and update the dates/times to Schedule the form; Also update the Form Pending Message and Form Expired Message if necessary. 
 5. Go to Confirmations and verify the confirmation message is what you'd like to use.
-6. Go to Personal Data > Retention Policy. The default is to retain entries indefinitely, but you can change this if you'd like. You can also manually delete entries. **NOTE** This setting DOES NOT remove the entries from the "Registration Entries" tab. 
+6. Go to Personal Data > Retention Policy. The default is to retain entries indefinitely, but you can change this if you'd like. You can also manually delete entries. _**NOTE:** This setting DOES NOT remove the entries from the "Registration Entries" tab._
+7. Insert the form via the Add Form button within a page or post.
+8. Insert the [registration_table] shortcode wherever you'd like to display the table of student registrants. 
