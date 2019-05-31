@@ -4,7 +4,7 @@ There are additional recommended plugins on the [main wiki](https://github.com/h
 ## Required Plugins
 * [Advanced Custom Fields Pro](https://www.advancedcustomfields.com/) – visual interface for custom fields. Our license allows us to use the plugin for Herbert Wertheim College of Engineering sites; contact us for a copy and license key. Note: you will need to enter the license key on each site where ACF Pro is activated in order to download plugin updates.
 * [Company Functionality](https://github.com/UFCISEMedia/cise-company-functionality-plugin) - This plugin allows registered companies to appear in a specified location. A copy of this plugin was also included in the theme download.
-* [Insert Pages](https://wordpress.org/plugins/insert-pages/) -  Required to be able to input career fair information in one place, and have it update throughout the site. 
+* [Insert Pages](https://wordpress.org/plugins/insert-pages/) -  Required to be able to input career fair information in one place and have it update throughout the site. Once installed, go to Settings > Insert Pages and change "Wrapper for inserts" to "Use inline wrapper."
 * [SVG Support](https://wordpress.org/plugins/svg-support/) - you can use a different plugin if you wish, but the site must support SVG uploads
 
 ## Recommended
