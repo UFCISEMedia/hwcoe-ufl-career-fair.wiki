@@ -12,7 +12,7 @@ There are additional recommended plugins on the [main wiki](https://github.com/h
 * [CISE CF Participants Registered](https://github.com/UFCISEMedia/cise-cf-participants-registered) - Allows students to register on the website and for that information to be displayed in a table somewhere on the website. (Requires Gravity Forms and Gravity forms + Custom Post Types to work.)
 * [Gravity Forms](https://www.gravityforms.com/) - intuitive forms manager. Our license allows us to use the plugin for Herbert Wertheim College of Engineering sites; contact the college for a copy.
 * [Gravity Forms + Custom Post Types](https://wordpress.org/plugins/gravity-forms-custom-post-types/) - Required if you would like to use the  Participants Registered plugin.
-* [HWCOE Q and A](https://github.com/hwcoe/hwcoe-ufl/wiki/HWCOE-QA) - Create and categorize FAQs and insert them in a page.
+* [HWCOE Q and A](https://github.com/hwcoe/hwcoe-ufl/wiki/HWCOE-QA) - Create and categorize FAQs and insert them in a page. An example of how this plugin was used can be found [here](https://careerfair.cise.ufl.edu/contact/).
 * [Page Links To](https://wordpress.org/plugins/page-links-to/) - Create a 301 redirect from a WordPress page to a URL of your choosing
 * [TablePress](https://wordpress.org/plugins/tablepress/) - Create and manage tables in WordPress.
 
