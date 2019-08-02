@@ -14,5 +14,6 @@ There are additional recommended plugins on the [main wiki](https://github.com/h
 * [Gravity Forms + Custom Post Types](https://wordpress.org/plugins/gravity-forms-custom-post-types/) - Required if you would like to use the  Participants Registered plugin.
 * [HWCOE Q and A](https://github.com/hwcoe/hwcoe-ufl/wiki/HWCOE-QA) - Create and categorize FAQs and insert them in a page. An example of how this plugin was used can be found [here](https://careerfair.cise.ufl.edu/contact/).
 * [Page Links To](https://wordpress.org/plugins/page-links-to/) - Create a 301 redirect from a WordPress page to a URL of your choosing
+* [Photo Gallery](https://wordpress.org/plugins/photo-gallery/) - Useful for displaying event photos or recommended attire. 
 * [TablePress](https://wordpress.org/plugins/tablepress/) - Create and manage tables in WordPress.
 
