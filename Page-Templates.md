@@ -3,6 +3,7 @@ Information about page templates provided for this theme can be found in the [ma
 
 ## Landing Page - No Container
 This is the recommended page template for the career fair site. Modifications to this template have been made for the theme and content modules have been added to this template that are specific to the theme. 
+
 This is a flexible template used to display custom HTML layouts, page elements, content module shortcodes, or page section widgets. The content area does not have any margins.
 
 * Featured Image (optional) – displays the page’s featured image, if it exists.
@@ -13,6 +14,8 @@ This is a flexible template used to display custom HTML layouts, page elements, 
 
 ### Landing Page Layout
 Details about content modules specific to the Landing Page - No Container template for the Career Fair theme can be found below. 
+
 The Landing Page templates offer several flexible content options. You can use a combination of these, or simply enter text and images in the WordPress content window. See Page Templates for an explanation of differences between landing page templates, widgets and shortcodes.
+
 The Featured Image is used as the hero image.
 
