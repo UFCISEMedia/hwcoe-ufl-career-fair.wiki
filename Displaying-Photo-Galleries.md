@@ -1,5 +1,6 @@
 # Display Photo Galleries
 This page explains how to display a photo gallery slideshow on your site as seen [here](https://careerfair.cise.ufl.edu/students/).
+![photo gallery sample](https://www.cise.ufl.edu/static/plugin_tutorials/PhotoGalleryEX.png)
 
 ## Instructions
 1. Add the [Photo Gallery Plugin](https://wordpress.org/plugins/photo-gallery/).
