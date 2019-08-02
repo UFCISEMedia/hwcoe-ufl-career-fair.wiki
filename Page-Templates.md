@@ -10,7 +10,7 @@ This is a flexible template used to display custom HTML layouts, page elements, 
 * Title - only displayed if there is a Featured Image, overlaying it.
 * Page Content – This is text entered into the WordPress page editor. Use for standard WordPress content or shortcodes.
 * Page Sections – displays any widgets in the Page Sections Sidebar below the page text, if any exist.
-* To use Advanced Custom Fields modules and take advantage of more content options, see Landing Page Layout instructions.
+* To use Advanced Custom Fields modules and take advantage of more content options, see [Landing Page Layout](https://github.com/UFCISEMedia/hwcoe-ufl-career-fair/wiki/Landing-Page-Layout) instructions.
 
 ## DO NOT USE
 Do not use the below templates for your content. These pages are used to hold the Career Fair Data Tags. 
