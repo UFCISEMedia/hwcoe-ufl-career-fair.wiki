@@ -51,7 +51,15 @@ Shows 3 or more boxes with information concerning important dates.
 5. Enter additional content, if desired
 
 ## Double Blocks
-f
+Displays two simple blocks of content side-by-side.
+
+![double blocks example](https://www.cise.ufl.edu/static/plugin_tutorials/doubleblock.png)
+[live example](https://careerfair.cise.ufl.edu/registration/)
+
+1. In Landing Page Modules, select Add Module > Double Blocks
+2. Enter a title for each block
+3. Enter a link for each block (optional)
+4. Enter an image for each block (optional)
 
 ## Tile Tabs Content
 Shows a color block with information to the right and corresponding content to the left. 
