@@ -71,7 +71,16 @@ Additional styling can be applied by adding a class to the "Class" box. Entering
 
 
 ## Company Display with Sort
-d
+Displays a mosaic of the companies that have registered for the Career Fair. Refer to the [Display Companies](https://github.com/UFCISEMedia/hwcoe-ufl-career-fair/wiki/Display-Companies) page for required details before using this module.
+
+![Display Companies example](https://www.cise.ufl.edu/static/plugin_tutorials/displaycompanies.png)
+[live example](https://careerfair.cise.ufl.edu/)
+
+1. In Landing Page Modules, select Add Module > Company Display with Sort
+2. Enter a section headline (optional)
+3. Add buttons (button names must correspond with the options under "Accepting" in the company post.)
+
+**Note**: This module was very specifically created for the CISE Career Fair website. If elements are not working expectedly, contact [Allison Logan](mailto:allisonlogan@ufl.edu) for assistance. 
 
 ## General Content
 Shows content in a container.
