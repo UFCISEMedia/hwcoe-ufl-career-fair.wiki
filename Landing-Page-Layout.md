@@ -31,13 +31,36 @@ Shows 3 boxes with information concerning important dates.
 5. Enter additional content, if desired
 
 ## Long Timeline Display
-f
+Shows 3 or more boxes with information concerning important dates.
+
+![long timeline example](https://www.cise.ufl.edu/static/plugin_tutorials/longtimeline.png)
+[live example](https://careerfair.cise.ufl.edu/companies/)
+
+1. In Landing Page Modules, select Add Module > Long Timeline Display
+2. Enter a section headline (optional)
+3. Enter a headline for each box
+4. Enter dates for each box
+5. Enter additional content, if desired
 
 ## Double Blocks
 f
 
 ##Tile Tabs Content
-d
+Shows a color block with information to the right and corresponding content to the left. 
+
+![Tile Tabs example](https://www.cise.ufl.edu/static/plugin_tutorials/tiletabs.png)
+[live example](https://careerfair.cise.ufl.edu/students/)
+
+1. In Landing Page Modules, select Add Module > Tile Tabs Content
+2. Enter a section headline (optional)
+3. Enter a tab title for each box
+4. Enter tab content for each box
+
+Additional styling can be applied by adding a class to the "Class" box. Entering "company-tiles" into the class box will style your content to display in the following way (adjusting for the amount of content respectively).
+
+![Tile Tabs example](https://www.cise.ufl.edu/static/plugin_tutorials/tiletabs2.png)
+[live example](https://careerfair.cise.ufl.edu/companies/)
+
 
 ##Company Display with Sort
 d
