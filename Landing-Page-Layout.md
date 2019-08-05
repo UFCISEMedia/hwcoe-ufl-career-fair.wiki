@@ -19,12 +19,16 @@ Shows content in a container with an image aligned left or right.
 S
 
 ## Short Timeline Display
-Shows 3 cards with information.
+Shows 3 boxes with information concerning important dates.
 
-In Landing Page Modules, select Add Module > Triple Image Callout
-Upload or choose a background image for the block, if desired
-Enter a headline and upload or select an image for each card (images will display at a max size of )
-Enter content and links for each card, if desired
+![short timeline example](https://www.cise.ufl.edu/static/plugin_tutorials/shorttimeline.png)
+[live example](https://careerfair.cise.ufl.edu/students/)
+
+1. In Landing Page Modules, select Add Module > Short Timeline Display
+2. Enter a section headline (optional)
+3. Enter a headline for each box
+4. Enter dates for each box
+5. Enter additional content, if desired
 
 ## Long Timeline Display
 f
