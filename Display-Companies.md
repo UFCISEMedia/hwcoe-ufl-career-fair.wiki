@@ -6,8 +6,8 @@ Ensure the required [Company Functionality](https://github.com/UFCISEMedia/cise-
 2. Add the company's name to the post title. 
 3. Add a new category called "current" (case sensitive) and make sure it's the only one checked.
 4. Change the post template: Template > Company Single Page
-5. Save a draft of the post. 
-6. After the page refreshes, add information to the additional fields that have appeared. 
+5. Click somewhere in the whitespace of the page so the template refreshes.  
+6. After the template updates, add information to the additional fields that have appeared. 
 7. Add a feature image and under Post Options, select "Hide Feature Image."
 8. Publish. 
 
