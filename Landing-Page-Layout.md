@@ -16,7 +16,15 @@ Using the Landing Page - No Container template enable several Advanced Custom Fi
 Shows content in a container with an image aligned left or right.
 
 ## Double Content
-S
+Allows two separate areas of content to display side-by-side.
+
+![double content example](https://www.cise.ufl.edu/static/plugin_tutorials/doublecontent.png)
+[live example](https://careerfair.cise.ufl.edu/students/)
+
+1. In Landing Page Modules, select Add Module > Double Content
+2. Enter a section headline (optional)
+3. Enter content for the left side
+4. Enter content for the right side
 
 ## Short Timeline Display
 Shows 3 boxes with information concerning important dates.
@@ -43,15 +51,7 @@ Shows 3 or more boxes with information concerning important dates.
 5. Enter additional content, if desired
 
 ## Double Blocks
-Allows two separate areas of content to display side-by-side.
-
-![double block example](https://www.cise.ufl.edu/static/plugin_tutorials/doubleblocks.png)
-[live example](https://careerfair.cise.ufl.edu/students/)
-
-1. In Landing Page Modules, select Add Module > Double Blocks
-2. Enter a section headline (optional)
-3. Enter content for the left side
-4. Enter content for the right side
+f
 
 ## Tile Tabs Content
 Shows a color block with information to the right and corresponding content to the left. 
