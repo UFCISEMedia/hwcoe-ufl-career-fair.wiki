@@ -1,5 +1,3 @@
-# **This Page is Under Construction**
-
 # Landing Page Layout
 The Landing Page templates offer several flexible content options. You can use a combination of these, or simply enter text and images in the WordPress content window. 
 
