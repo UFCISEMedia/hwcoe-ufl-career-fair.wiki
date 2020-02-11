@@ -11,5 +11,5 @@ Having a stylized button is an important part of the site. To achieve this withi
 
 4. Save your page. 
 
-**Be aware that this feature wraps a <div> around the linked text. If you are continuing to add content after this item, be sure to check that it is outside the div.**
+**Be aware that this feature wraps a 'div' around the linked text. If you are continuing to add content after this item, be sure to check that it is outside the div.**
 
