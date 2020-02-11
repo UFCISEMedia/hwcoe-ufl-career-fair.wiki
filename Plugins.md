@@ -8,6 +8,7 @@ There are additional recommended plugins on the [main wiki](https://github.com/h
 * [SVG Support](https://wordpress.org/plugins/svg-support/) - you can use a different plugin if you wish, but the site must support SVG uploads
 
 ## Recommended
+* [Book Now](https://wordpress.org/plugins/book-now/) - Gives you a fixed call to action button throughout your site. Can exclude pages in the settings via Page ID. View [Companies Page] (https://careerfair.cise.ufl.edu/companies/) for an example.  
 * [Broken Link Checker](https://wordpress.org/plugins/broken-link-checker/)
 * [CISE CF Participants Registered](https://github.com/UFCISEMedia/cise-cf-participants-registered) - Allows students to register on the website and for that information to be displayed in a table somewhere on the website. (Requires Gravity Forms and Gravity forms + Custom Post Types to work.)
 * [Gravity Forms](https://www.gravityforms.com/) - intuitive forms manager. Our license allows us to use the plugin for Herbert Wertheim College of Engineering sites; contact the college for a copy.
